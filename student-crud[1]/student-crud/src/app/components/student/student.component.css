@@ -1,0 +1,28 @@
+.container {
+  max-width: 100%;
+}
+
+.form-section {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  min-height: 100%;
+}
+
+.table-section {
+  border: 1px solid #ddd;
+  background-color: #ffffff;
+  overflow-y: auto;
+  max-height: 550px;
+}
+
+.table th, .table td {
+  vertical-align: middle;
+}
+
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
